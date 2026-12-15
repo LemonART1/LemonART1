@@ -28,10 +28,6 @@ I build web products and small tools that take the boring part out of a job.
 | [**ColoringA4**](https://github.com/LemonART1/coloring-a4) | Turns any picture into a printable A4 coloring page, fully offline | C#, WinForms, ONNX Runtime |
 | [**Steam Card Scout**](https://github.com/LemonART1/steam-card-scout) | Finds Steam games whose trading card drops pay back part of the price | Node.js |
 
-## Contact
-
-Have a project or an order in mind? Write to **[support@vault3d.app](mailto:support@vault3d.app)**.
-
 ## Toolbox
 
 `JavaScript` `Node.js` `C#` `Python` `HTML/CSS` `Supabase`
