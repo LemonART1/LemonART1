@@ -1,21 +1,33 @@
-## Hi, I'm LemonART
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Vault, independent developer from Ukraine">
+</p>
 
-Independent developer from Ukraine. I build web products, small desktop tools and automation.
+I build web products and small tools that take the boring part out of a job.
 
-### Vault 3D
+## Live sites
 
-Generate 3D models from text or images, preview them in the browser and export GLB, OBJ or STL.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://vault3d.app"><img src="assets/vault3d.png" alt="Vault 3D"></a>
+      <h3><a href="https://vault3d.app">Vault 3D →</a></h3>
+      <p>Turn a picture or a text prompt into a 3D model. Preview it in the browser, export GLB, OBJ or STL, pay per model.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://modvault.space"><img src="assets/modvault.png" alt="ModVault"></a>
+      <h3><a href="https://modvault.space">ModVault →</a></h3>
+      <p>A catalog of mods for popular PC games, with search, screenshots, versions and file sizes.</p>
+    </td>
+  </tr>
+</table>
 
-**[vault3d.app →](https://vault3d.app)**
-
-### Projects
+## Open source
 
 | Project | What it does | Built with |
 |---|---|---|
-| [ColoringA4](https://github.com/LemonART1/coloring-a4) | Turns any picture into a printable A4 coloring page, fully offline | C#, WinForms, ONNX Runtime |
-| [Steam Card Scout](https://github.com/LemonART1/steam-card-scout) | Finds Steam games whose trading card drops pay back part of the price | Node.js |
-| [ModVault](https://modvault.space) | Catalog of mods for popular PC games | JavaScript, Supabase |
+| [**ColoringA4**](https://github.com/LemonART1/coloring-a4) | Turns any picture into a printable A4 coloring page, fully offline | C#, WinForms, ONNX Runtime |
+| [**Steam Card Scout**](https://github.com/LemonART1/steam-card-scout) | Finds Steam games whose trading card drops pay back part of the price | Node.js |
 
-### Toolbox
+## Toolbox
 
-`JavaScript` · `Node.js` · `C#` · `Python` · `HTML/CSS` · `Supabase`
+`JavaScript` `Node.js` `C#` `Python` `HTML/CSS` `Supabase`
