@@ -25,6 +25,9 @@ I build web products and small tools that take the boring part out of a job.
 
 | Project | What it does | Built with |
 |---|---|---|
+| [**ModelPress**](https://github.com/LemonART1/modelpress) | Converts and optimizes 3D models for printing, games and web. [Download for Windows](https://github.com/LemonART1/modelpress/releases/tag/v1.0) | Python, trimesh |
+| [**job-radar**](https://github.com/LemonART1/job-radar) | Collects fresh jobs from open sources and ranks them against your resume | Node.js |
+| [**tg-to-obsidian**](https://github.com/LemonART1/tg-to-obsidian) | Saves public Telegram channel posts as Obsidian notes | Node.js, cheerio |
 | [**ColoringA4**](https://github.com/LemonART1/coloring-a4) | Turns any picture into a printable A4 coloring page, fully offline | C#, WinForms, ONNX Runtime |
 | [**Steam Card Scout**](https://github.com/LemonART1/steam-card-scout) | Finds Steam games whose trading card drops pay back part of the price | Node.js |
 
