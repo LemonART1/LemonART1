@@ -9,14 +9,14 @@ I build web products and small tools that take the boring part out of a job.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://vault3d.app"><img src="assets/vault3d.png" alt="Vault 3D"></a>
-      <h3><a href="https://vault3d.app">Vault 3D →</a></h3>
-      <p>Turn a picture or a text prompt into a 3D model. Preview it in the browser, export GLB, OBJ or STL, pay per model.</p>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://modvault.space"><img src="assets/modvault.png" alt="ModVault"></a>
       <h3><a href="https://modvault.space">ModVault →</a></h3>
       <p>A catalog of mods for popular PC games, with search, screenshots, versions and file sizes.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://vault3d.app"><img src="assets/vault3d.png" alt="Vault 3D"></a>
+      <h3><a href="https://vault3d.app">Vault 3D →</a></h3>
+      <p>Turn a picture or a text prompt into a 3D model. Preview it in the browser, export GLB, OBJ or STL, pay per model.</p>
     </td>
   </tr>
 </table>
