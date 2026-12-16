@@ -25,14 +25,14 @@ I build web products and small tools that take the boring part out of a job.
 
 | Project | What it does | Built with |
 |---|---|---|
-| [**ModelPress**](https://github.com/LemonART1/modelpress) | Converts and optimizes 3D models for printing, games and web. [Download for Windows](https://github.com/LemonART1/modelpress/releases/tag/v1.0) | Python, trimesh |
+| [**ModelPress**](https://github.com/LemonART1/modelpress) | Converts and optimizes 3D models for printing, games and web. [Download for Windows](https://github.com/LemonART1/modelpress/releases/latest) | Python, trimesh |
 | [**Mod Undo**](https://github.com/LemonART1/mod-undo) | Snapshots a game folder before modding and puts the original files back. [Download for Windows](https://github.com/LemonART1/mod-undo/releases/tag/v1.0) | Python |
 | [**Save Keeper**](https://github.com/LemonART1/save-keeper) | Keeps copies of game saves and restores any of them. [Download for Windows](https://github.com/LemonART1/save-keeper/releases/tag/v1.0) | Python |
 | [**Loudbox**](https://github.com/LemonART1/loudbox) | Levels loudness, trims silence and makes loops for game sounds. [Download for Windows](https://github.com/LemonART1/loudbox/releases/tag/v1.0) | Python |
 | [**asset-radar**](https://github.com/LemonART1/asset-radar) | Shows fresh free game assets from open catalogs, with licenses and a ready credits list | Node.js |
 | [**job-radar**](https://github.com/LemonART1/job-radar) | Collects fresh jobs from open sources and ranks them against your resume | Node.js |
 | [**tg-to-obsidian**](https://github.com/LemonART1/tg-to-obsidian) | Saves public Telegram channel posts as Obsidian notes | Node.js, cheerio |
-| [**ColoringA4**](https://github.com/LemonART1/coloring-a4) | Turns any picture into a printable A4 coloring page, fully offline | C#, WinForms, ONNX Runtime |
+| [**ColoringA4**](https://github.com/LemonART1/coloring-a4) | Turns any picture into a printable A4 coloring page, fully offline. [Download for Windows](https://github.com/LemonART1/coloring-a4/releases/latest) | C#, WinForms, ONNX Runtime |
 | [**Steam Card Scout**](https://github.com/LemonART1/steam-card-scout) | Finds Steam games whose trading card drops pay back part of the price | Node.js |
 
 ## Contact
