@@ -25,6 +25,7 @@ I build web products and small tools that take the boring part out of a job.
 
 | Project | What it does | Built with |
 |---|---|---|
+| [**Vault Peek**](https://github.com/LemonART1/vault-peek) | Instant read-only viewer for game-dev files: images, 3D models (glTF, FBX, OBJ), audio, fonts. [Download for Windows](https://github.com/LemonART1/vault-peek/releases/latest) | Rust, WebView2 |
 | [**ModelPress**](https://github.com/LemonART1/modelpress) | Converts and optimizes 3D models for printing, games and web. [Download for Windows](https://github.com/LemonART1/modelpress/releases/latest) | Python, trimesh |
 | [**Mod Undo**](https://github.com/LemonART1/mod-undo) | Snapshots a game folder before modding and puts the original files back. [Download for Windows](https://github.com/LemonART1/mod-undo/releases/tag/v1.0) | Python |
 | [**Save Keeper**](https://github.com/LemonART1/save-keeper) | Keeps copies of game saves and restores any of them. [Download for Windows](https://github.com/LemonART1/save-keeper/releases/tag/v1.0) | Python |
